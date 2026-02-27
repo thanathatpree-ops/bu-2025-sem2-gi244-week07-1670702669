@@ -14,6 +14,7 @@ public class MoveLeft : MonoBehaviour
     void Update()
     {
         // ใช้ FindGameobjectwithtag จะ optimizeและประสิทธิภาพดีมากกว่า
+        
         GameObject go = GameObject.Find("Player");
         PlayerController player = go.GetComponent<PlayerController>();
         if (player.isGameOver == false)
